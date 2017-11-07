@@ -15,26 +15,26 @@ Finally, please make sure you understand the data and the biological parameters 
 # First Steps
 
 ## Installing the Package
-You can install the development version of the package from GitHub using the `devtools` package:
+1) `devtools`: You can install the development version of the package from GitHub using the `devtools` package:
 ```{r, eval=FALSE}
 install.packages("devtools", repos='http://cran.us.r-project.org')
 ```
 
-Before installing LIME, make sure you have two TMB-related packages. The first is the `TMB` package itself. I recommend the development version from github, installed by cloning/downloading and unzipping the repository at https://github.com/kaskr/adcomp, then type `make` in the command prompt open at the adcomp directory. 
+2) Follow the steps to install TMB:
 
-The second required package is `TMBhelper`:
+Windows: https://github.com/kaskr/adcomp/wiki/Windows-installation
+Linux: https://github.com/kaskr/adcomp (See README)
+Mac: should be the same as Linux, please see contact info under Bug Reports if that doesn't work.
+
+3) Install required package `TMBhelper`:
 ```{r, eval=FALSE}
 devtools::install_github("kaskr/TMB_contrib_R/TMBhelper")
 ```
 
 
-With `TMB` and `TMBhelper` installed, you should now be ready to install LIME:
+4) Install LIME:
 ```{r, eval=FALSE}
 devtools::install_github("merrillrudd/LIME")
 ```
-The installation may produce error messages requiring other packages. You can download those from CRAN if they are not automatically downloaded in the LIME installation process, and then re-run the above code to install LIME. 
 
-## Load the Package
-```{r, message=FALSE}
-library(LIME)
-```
+The installation may produce error messages requiring other packages. You can download those from CRAN if they are not automatically downloaded in the LIME installation process, and then start from the step that produced the error. Again, please use the contact info in Bug Reports if this doesn't work, as you may have discovered a new installation error... congratulations!
