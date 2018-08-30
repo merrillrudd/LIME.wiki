@@ -20,18 +20,10 @@ Finally, please make sure you understand the data and the biological parameters 
 install.packages("devtools", repos='http://cran.us.r-project.org')
 ```
 
-2) Follow the steps to install TMB:
-
-Windows: https://github.com/kaskr/adcomp/wiki/Windows-installation
-
-Linux: https://github.com/kaskr/adcomp (See README)
-
-Mac: should be the same as Linux, please see contact info under Bug Reports if that doesn't work.
-
-3) Install required package `TMBhelper`:
-```{r, eval=FALSE}
-devtools::install_github("kaskr/TMB_contrib_R/TMBhelper")
-```
+2) Make sure you have the latest Rtools installed and in your system path.
+Install Rtools at: https://cran.r-project.org/bin/windows/Rtools/
+Download and run the latest .exe file.
+During installation, make sure you check a box that allows Rtools to be written into your system path.
 
 
 4) Install LIME:
